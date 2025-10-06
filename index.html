@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- link tailwindcss via CDN  -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- import google font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- fav icon  -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <!-- add custom font to tailwindcss  -->
+    <style type="text/tailwindcss">
+      @theme {
+        --font-redhat: "Red Hat Display", sans-serif;
+      }
+    </style>
+    <title>Order summary card</title>
+  </head>
+  <body
+    class="font-redhat bg-blue-100 flex items-center justify-center min-h-screen p-2"
+  >
+    <div id="order-card" class="bg-white rounded-xl text-center shadow-xl">
+      <img
+        src="./images/illustration-hero.svg"
+        alt="illustration-hero"
+        class="rounded-t-xl"
+      />
+      <div
+        class="flex flex-col items-center justify-center"
+        id="details-container"
+      >
+        <h1 class="text-2xl font-extrabold text-slate-800 my-3">
+          Order Summary
+        </h1>
+        <p class="max-w-[18em] sm:max-w-[20em] text-slate-500 my-3">
+          You can now listen to millions of songs, audiobooks, and podcasts on
+          any device anywhere you like!
+        </p>
+        <div
+          class="flex items-center justify-center my-3 bg-blue-50 p-4 rounded-xl"
+        >
+          <img src="./images/icon-music.svg" alt="icon-music" />
+          <div class="flex flex-col items-center justify-center px-4">
+            <p class="text-slate-800 font-extrabold">Annual Plan</p>
+            <p class="text-slate-500">$59.99/year</p>
+          </div>
+          <button class="text-blue-300 font-extrabold ml-9 hover:text-blue-400">
+            change
+          </button>
+        </div>
+        <div class="flex flex-col items-center justify-center my-3 space-y-3">
+          <button
+            class="bg-blue-700 hover:bg-blue-800 text-white font-extrabold py-4 px-16 rounded-xl shadow-lg shadow-blue-500/50"
+          >
+            Proceed to Payment
+          </button>
+          <button
+            class="text-slate-500 hover:text-slate-600 font-extrabold mb-6"
+          >
+            Cancel Order
+          </button>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
